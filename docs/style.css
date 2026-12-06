@@ -122,3 +122,5 @@ main pre { background: var(--surface); border-inline-start: 3px solid var(--elec
 @media (max-width: 34rem) {
   .downloads { grid-template-columns: 1fr; }
 }
+
+.video-demo video { display:block; width:100%; height:auto; max-width:64rem; background:#061723; border:1px solid var(--edge); border-radius:1rem; box-shadow:var(--panel-glow); }

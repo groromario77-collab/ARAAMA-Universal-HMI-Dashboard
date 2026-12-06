@@ -16,6 +16,7 @@
 <main><h1>Jedno MQTT téma, dva ukazatele a dva grafy</h1>
 <p>Na pokojovém panelu chci vidět aktuální teplotu a vlhkost a pod nimi průběh za poslední půlhodinu. Čidlo posílá obě čísla v jedné zprávě. V ARAAMA k tomu stačí dva tagy. Každý čte vlastní pole JSON, má vlastní jednotku a ukládá vlastní historii.</p>
 <p><a href="#network">Připojení</a> · <a href="#temperature">Teplota</a> · <a href="#humidity">Vlhkost</a> · <a href="#result">Kontrola čtyř karet</a></p>
+<p><a href="../../#mqtt-video">Video: skenování, import a nastavení karet</a></p>
 <h2 id="network">1. Připojení tabletu k brokeru</h2>
 <p>Připravte si ARAAMA 0.1.10 na Androidu, počítač s Pythonem 3 a klientem Mosquitto <code>mosquitto_pub</code> a MQTT broker dostupný z obou zařízení. Pro tento pokus dodá hodnoty generátor. <a href="../../../labs/files/ARAAMA-ESP32-labs-CS.zip">Stáhnout generátor a panel RoomAir</a> · <a href="../room-air/">Zapojení ESP32 a DHT22</a></p>
 <p>Pokud chcete otevřít hotový panel, v <strong>Nastavení → Projekty</strong> nejprve exportujte svůj otevřený projekt. Poté z rozbaleného archivu otevřete <code>RoomAir/panel.json</code>. Obsahuje všechny čtyři karty. Pro ruční sestavení začněte na prázdné obrazovce cvičného projektu.</p>

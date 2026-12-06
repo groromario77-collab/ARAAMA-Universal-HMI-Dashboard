@@ -16,6 +16,7 @@
 <main><h1>One MQTT topic, two gauges and two charts</h1>
 <p>On my room dashboard I want the latest temperature and humidity at a glance, with half an hour of history below. The sensor publishes both numbers in one message. ARAAMA reads that message through two tags, each with its own JSON field, unit and history.</p>
 <p><a href="#network">Broker connection</a> · <a href="#temperature">Temperature</a> · <a href="#humidity">Humidity</a> · <a href="#result">Check the four cards</a></p>
+<p><a href="../../#mqtt-video">Watch: scan, import and customise cards</a></p>
 <h2 id="network">1. Connect the tablet to the broker</h2>
 <p>You need ARAAMA 0.1.10 on Android, Python 3 and the Mosquitto client <code>mosquitto_pub</code> on a computer, and an MQTT broker both devices can reach. The generator supplies the readings for this exercise. <a href="../files/ARAAMA-ESP32-labs.zip">Download the generator and RoomAir panel</a> · <a href="../room-air/">ESP32 and DHT22 wiring</a></p>
 <p>To try the finished layout, export your current project in <strong>Settings → Projects</strong>, then open <code>RoomAir/panel.json</code> from the extracted archive. It already contains four cards. To build them yourself, start on an empty screen in a practice project.</p>
